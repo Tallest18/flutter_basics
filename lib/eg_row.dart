@@ -1,0 +1,45 @@
+// use of row
+
+
+import 'package:flutter/material.dart';
+
+void main() => runApp(MaterialApp(
+      home: Home(),
+    ));
+
+    class Home extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+        appBar: AppBar(
+          title: Text('Flutter App'),
+          centerTitle: true,
+          backgroundColor: Colors.red[600],
+        ),
+        body: Row(
+          mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: <Widget>[
+            Text('Hello, nice to meet you!'),
+            FlatButton(
+              onPressed: () {},
+              color: Colors.red[600],
+              child: Text('Click'),
+            ),
+            Container(
+              color: Colors.grey[400],
+              padding: EdgeInsets.all(20.0),
+              margin: EdgeInsets.symmetric(horizontal: 50.0, vertical: 20.0),
+              child: Text('Hello, nice to meet you!'),
+            ),
+          ],
+        ),
+        floatingActionButton: FloatingActionButton(
+          onPressed: () {},
+          backgroundColor: Colors.red[600],
+          child: Text('Click'),
+        ),
+      );
+  }
+}
+    
